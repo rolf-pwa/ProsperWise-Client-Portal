@@ -1,0 +1,6 @@
+{
+  "name": "ProsperWise Client Portal",
+  "description": "Exclusive multi-family office wealth management portal for ProsperWise, featuring the Tier 3 Legacy Dashboard and secure client boundaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
